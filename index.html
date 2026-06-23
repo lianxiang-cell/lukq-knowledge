@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="zh-CN"><head><base href="autoclaw-local-html://56de3ed2-9bd6-46a9-9be7-792cfcff9efa/Users/xianglian/Downloads/openclaw-autoclaw/%E5%90%95%E5%85%8B%E5%8B%A4%E4%B8%AA%E4%BA%BA%E7%9F%A5%E8%AF%86%E5%BA%93%E6%8A%A5%E5%91%8A.html">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>吕克勤个人知识库 · 思想演化全景报告</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #eff6ff;
+    --bg-alt: #dbeafe;
+    --surface: #ffffff;
+    --surface-light: #f0f9ff;
+    --text: #0c1929;
+    --text-secondary: #475569;
+    --text-tertiary: #94a3b8;
+    --accent: #2563eb;
+    --accent-light: rgba(37,99,235,0.1);
+    --accent-glow: rgba(37,99,235,0.2);
+    --border: #e2e8f0;
+    --border-light: #f1f5f9;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+    --shadow: 0 4px 24px rgba(37,99,235,0.12);
+    --radius: 20px;
+    --radius-sm: 12px;
+    --radius-xs: 8px;
+    --gradient-1: linear-gradient(135deg, #2563eb 0%, #1d4ed8 50%, #1e40af 100%);
+    --gradient-2: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    --gradient-3: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    --gradient-4: linear-gradient(135deg, #818cf8 0%, #6366f1 100%);
+    --gradient-5: linear-gradient(135deg, #38bdf8 0%, #0ea5e9 100%);
+    --gradient-6: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    --gradient-7: linear-gradient(135deg, #93c5fd 0%, #60a5fa 100%);
+    --hero-bg: linear-gradient(180deg, #eff6ff 0%, #dbeafe 30%, #bfdbfe 60%, #eff6ff 100%);
+  }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Navigation */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(239,246,255,0.85);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(37,99,235,0.2);
+    padding: 0 2rem;
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 52px;
+  }
+  .nav-title { font-size: 1.1rem; font-weight: 600; letter-spacing: -0.02em; color: #1e293b; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.82rem; color: #475569; text-decoration: none;
+    font-weight: 400; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: #2563eb; }
+
+  /* Hero */
+  .hero {
+    text-align: center; padding: 6rem 2rem 5rem;
+    max-width: 900px; margin: 0 auto;
+    position: relative;
+  }
+  .hero::before {
+    content: ''; position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(59,130,246,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-label {
+    display: inline-block; font-size: 0.78rem; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: #1d4ed8; margin-bottom: 1.5rem;
+    background: rgba(37,99,235,0.12); padding: 0.4rem 1.2rem; border-radius: 50px;
+  }
+  .hero h1 {
+    font-size: 3.5rem; font-weight: 700; letter-spacing: -0.04em;
+    line-height: 1.15; margin-bottom: 1.2rem;
+    color: #ffffff;
+    text-shadow: 0 2px 30px rgba(37,99,235,0.35);
+  }
+  .hero-subtitle {
+    font-size: 1.2rem; color: #475569; font-weight: 400;
+    max-width: 600px; margin: 0 auto 2.5rem; line-height: 1.6;
+  }
+  .hero-stats {
+    display: flex; justify-content: center; gap: 3rem;
+    margin-top: 1rem;
+  }
+  .hero-stat {
+    text-align: center;
+  }
+  .hero-stat-number {
+    font-size: 2.8rem; font-weight: 700; letter-spacing: -0.03em;
+    background: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .hero-stat-label {
+    font-size: 0.85rem; color: #64748b; margin-top: 0.3rem;
+  }
+  .hero-stats .sep { width: 1px; background: #334155; }
+
+  /* Section */
+  .section {
+    max-width: 1100px; margin: 0 auto; padding: 3rem 2rem;
+  }
+  .section-header {
+    text-align: center; margin-bottom: 2.5rem;
+  }
+  .section-num {
+    display: inline-block; width: 40px; height: 40px; line-height: 40px;
+    background: var(--gradient-2); color: white; border-radius: 50%;
+    font-size: 0.85rem; font-weight: 600; margin-bottom: 0.8rem;
+    box-shadow: 0 2px 12px rgba(59,130,246,0.4);
+  }
+  .section h2 {
+    font-size: 2.2rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.5rem;
+    color: #0c1929;
+  }
+  .section h3 {
+    font-size: 1.4rem; font-weight: 600; letter-spacing: -0.02em; margin: 2rem 0 1rem;
+    color: #1e293b;
+  }
+  .section-desc {
+    color: #475569; font-size: 1rem; max-width: 600px; margin: 0 auto;
+  }
+
+  /* Cards */
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+  .card {
+    background: var(--surface); border-radius: var(--radius-sm); padding: 1.8rem;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--border);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: rgba(37,99,235,0.4); }
+  .card-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+  .card h4 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.6rem; letter-spacing: -0.01em; color: #0c1929; }
+  .card p { color: #475569; font-size: 0.92rem; line-height: 1.65; }
+  .card .quote {
+    margin-top: 1rem; padding: 0.8rem 1rem; background: var(--accent-light);
+    border-radius: var(--radius-xs); font-size: 0.85rem; color: #1d4ed8;
+    font-style: italic; border-left: 3px solid var(--accent);
+  }
+
+  /* Mindmap */
+  .mindmap-container {
+    background: var(--surface); border-radius: var(--radius);
+    padding: 2.5rem; box-shadow: var(--shadow-sm); border: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .mindmap-core {
+    text-align: center; padding: 1.2rem 2rem; border-radius: 50px;
+    background: var(--gradient-1); color: white; font-weight: 700;
+    font-size: 1.1rem; display: inline-block; margin: 0 auto 2.5rem;
+  }
+  .mindmap-level {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 1.5rem;
+  }
+  .mindmap-item {
+    padding: 0.7rem 1.4rem; border-radius: 50px; font-size: 0.88rem; font-weight: 500;
+    white-space: nowrap;
+  }
+  .mindmap-item.purple { background: rgba(37,99,235,0.12); color: #1d4ed8; }
+  .mindmap-item.pink { background: rgba(99,102,241,0.12); color: #4f46e5; }
+  .mindmap-item.blue { background: rgba(14,165,233,0.12); color: #0284c7; }
+  .mindmap-item.green { background: rgba(37,99,235,0.08); color: #2563eb; }
+  .mindmap-item.orange { background: rgba(129,140,248,0.12); color: #6366f1; }
+
+  /* Timeline */
+  .timeline { position: relative; padding-left: 3rem; }
+  .timeline::before {
+    content: ''; position: absolute; left: 1rem; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(to bottom, #3b82f6, #1d4ed8, #2563eb, #60a5fa, #818cf8, #6366f1);
+  }
+  .timeline-item { position: relative; margin-bottom: 2.2rem; }
+  .timeline-dot {
+    position: absolute; left: -2.3rem; top: 0.3rem;
+    width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--accent);
+    background: white;
+  }
+  .timeline-year {
+    font-size: 1.3rem; font-weight: 700; color: var(--accent); margin-bottom: 0.3rem;
+  }
+  .timeline-text { color: #475569; font-size: 0.92rem; line-height: 1.65; }
+
+  /* Keywords cloud */
+  .keywords-cloud {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem;
+    padding: 2rem 0;
+  }
+  .keyword {
+    padding: 0.5rem 1.3rem; border-radius: 50px; font-size: 0.9rem;
+    font-weight: 500; transition: transform 0.2s;
+  }
+  .keyword:hover { transform: scale(1.05); }
+  .keyword.xl { font-size: 1.4rem; padding: 0.7rem 1.8rem; font-weight: 700; }
+  .keyword.lg { font-size: 1.15rem; padding: 0.6rem 1.6rem; font-weight: 600; }
+  .keyword.md { font-size: 0.95rem; }
+  .keyword.sm { font-size: 0.8rem; }
+  .keyword.g1 { background: rgba(37,99,235,0.12); color: #1d4ed8; }
+  .keyword.g2 { background: rgba(29,78,216,0.12); color: #2563eb; }
+  .keyword.g3 { background: rgba(14,165,233,0.12); color: #0284c7; }
+  .keyword.g4 { background: rgba(129,140,248,0.12); color: #6366f1; }
+  .keyword.g5 { background: rgba(99,102,241,0.12); color: #4f46e5; }
+  .keyword.g6 { background: rgba(37,99,235,0.07); color: #3b82f6; }
+
+  /* Logic model */
+  .logic-flow {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem;
+    padding: 2rem 0;
+  }
+  .logic-node {
+    padding: 0.9rem 1.5rem; border-radius: var(--radius-sm); font-weight: 600;
+    font-size: 0.9rem; text-align: center; background: var(--surface);
+    box-shadow: var(--shadow-sm); border: 1px solid var(--border);
+    min-width: 140px; color: #0c1929;
+  }
+  .logic-arrow { font-size: 1.5rem; color: #93c5fd; }
+  .logic-node.primary { background: var(--gradient-1); color: white; border: none; }
+  .logic-node.secondary { background: var(--accent-light); color: #1d4ed8; border-color: var(--accent); }
+
+  /* Knowledge cards */
+  .kc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+  .kc-card {
+    background: var(--surface); border-radius: var(--radius-sm); padding: 1.5rem;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--border);
+    border-top: 3px solid var(--accent); transition: transform 0.2s;
+  }
+  .kc-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .kc-card.kc-1 { border-top-color: #2563eb; }
+  .kc-card.kc-2 { border-top-color: #1d4ed8; }
+  .kc-card.kc-3 { border-top-color: #3b82f6; }
+  .kc-card.kc-4 { border-top-color: #6366f1; }
+  .kc-card.kc-5 { border-top-color: #4f46e5; }
+  .kc-card.kc-6 { border-top-color: #0284c7; }
+  .kc-num { font-size: 0.7rem; font-weight: 600; color: #3b82f6; margin-bottom: 0.4rem; }
+  .kc-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.5rem; color: #0c1929; }
+  .kc-card .kc-quote { font-size: 0.83rem; color: #475569; line-height: 1.6; font-style: italic; }
+  .kc-card .kc-source { font-size: 0.72rem; color: #94a3b8; margin-top: 0.6rem; }
+
+  /* Scenarios */
+  .scenario-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
+  .scenario-card {
+    background: var(--surface); border-radius: var(--radius-sm); padding: 1.5rem;
+    box-shadow: var(--shadow-sm); border: 1px solid var(--border); text-align: center;
+    transition: transform 0.2s;
+  }
+  .scenario-card:hover { transform: translateY(-2px); border-color: rgba(37,99,235,0.4); }
+  .scenario-card .sc-emoji { font-size: 2.2rem; margin-bottom: 0.6rem; }
+  .scenario-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.4rem; color: #0c1929; }
+  .scenario-card p { font-size: 0.83rem; color: #475569; line-height: 1.55; }
+
+  /* Evidence index */
+  .evidence-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  .evidence-table th {
+    text-align: left; padding: 0.8rem 1rem; font-weight: 600; color: #0c1929;
+    border-bottom: 2px solid var(--border); background: var(--surface-light);
+    position: sticky; top: 52px;
+  }
+  .evidence-table td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--border); color: #475569; }
+  .evidence-table tr:hover td { background: var(--accent-light); }
+  .evidence-table .t-year { color: #2563eb; font-weight: 600; white-space: nowrap; }
+
+  /* Footer */
+  .footer {
+    text-align: center; padding: 3rem 2rem; color: #94a3b8;
+    font-size: 0.85rem; border-top: 1px solid var(--border);
+  }
+
+  /* Animations */
+  .fade-in { opacity: 0; transform: translateY(20px); animation: fadeIn 0.6s ease forwards; }
+  @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .hero-stats { flex-direction: column; gap: 1rem; }
+    .nav-links { display: none; }
+    .section { padding: 2rem 1rem; }
+    .section h2 { font-size: 1.6rem; }
+    .logic-flow { flex-direction: column; }
+    .logic-arrow { transform: rotate(90deg); }
+  }
+
+  /* Print */
+  @media print {
+    .nav { position: static; }
+    .section { break-inside: avoid; }
+    body { font-size: 14px; background: white; color: #1d1d1f; }
+    .card, .kc-card, .scenario-card, .mindmap-container, .evidence-table th, .evidence-table td,
+    .logic-node, .timeline-text, .card p, .card h4, .kc-card h4, .kc-card .kc-quote,
+    .section h2, .section h3, .scenario-card h4, .scenario-card p, .footer {
+      color: #1d1d1f !important; background: white !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-title">吕克勤 · 知识库</div>
+    <ul class="nav-links">
+      <li><a href="#data">数据说明</a></li>
+      <li><a href="#method">分析方法</a></li>
+      <li><a href="#mindmap">思想地图</a></li>
+      <li><a href="#timeline">年度变化</a></li>
+      <li><a href="#keywords">关键词</a></li>
+      <li><a href="#management">企业管理</a></li>
+      <li><a href="#education">家庭教育</a></li>
+      <li><a href="#philosophy">人生哲理</a></li>
+      <li><a href="#growth">个人成长</a></li>
+      <li><a href="#society">社会观察</a></li>
+      <li><a href="#logic">底层逻辑</a></li>
+      <li><a href="#scenarios">应用场景</a></li>
+      <li><a href="#cards">知识卡片</a></li>
+      <li><a href="#conclusion">结论</a></li>
+      <li><a href="#evidence">证据索引</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-label">微博思想演化全景报告 · 2011—2025</div>
+  <h1 style="color: rgb(55, 98, 232);">克勤思想：在不确定的世界中持续解决真实问题</h1>
+  <p class="hero-subtitle">
+    15 年、500+ 条微博、一个制造业企业家的思想轨迹。不是成功学教条，不是管理教科书，
+    而是一个人面对市场、组织、家庭和自我时的真实思考。
+  </p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-number">15</div>
+      <div class="hero-stat-label">年时间跨度</div>
+    </div>
+    <div class="sep"></div>
+    <div class="hero-stat">
+      <div class="hero-stat-number">500+</div>
+      <div class="hero-stat-label">条微博分析</div>
+    </div>
+    <div class="sep"></div>
+    <div class="hero-stat">
+      <div class="hero-stat-number">12</div>
+      <div class="hero-stat-label">条底层逻辑</div>
+    </div>
+    <div class="sep"></div>
+    <div class="hero-stat">
+      <div class="hero-stat-number">52</div>
+      <div class="hero-stat-label">张知识卡片</div>
+    </div>
+  </div>
+</section>
+
+<!-- 1. 数据说明 -->
+<section class="section" id="data">
+  <div class="section-header">
+    <div class="section-num">1</div>
+    <h2>数据说明</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>数据来源</h4>
+      <p>微博用户 @吕克勤（UID: 2215400643）公开发布的原创微博文字内容。通过截图 OCR 识别与文字提取，按年份整理汇总为文档。</p>
+    </div>
+    <div class="card">
+      <h4>时间范围</h4>
+      <p>2011年7月 至 2025年5月，跨越 15 个自然年度。其中 2011-2018 年为高密度表达期，2019-2025 年表达频率逐渐降低、内容风格转向生活美学。</p>
+    </div>
+    <div class="card">
+      <h4>数据规模</h4>
+      <p>原始文档共计 5 份，涵盖 2011-2012、2013-2014、2015-2016、2017-2018、2018-2025 五个时间段，约 500+ 条原创微博。</p>
+    </div>
+    <div class="card">
+      <h4>信息类型</h4>
+      <p>主要为企业管理思考、团队观察、育儿理念、人生感悟、读书笔记、社会评论、年度总结，后期大量增加风景摄影与短句表达。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 分析方法 -->
+<section class="section" id="method">
+  <div class="section-header">
+    <div class="section-num">2</div>
+    <h2>分析方法</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">📖</div>
+      <h4>文本全量阅读</h4>
+      <p>对 2011-2025 年全部微博正文进行逐条阅读与上下文理解，确保不遗漏主题线索和思想转折。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏷️</div>
+      <h4>主题归类编码</h4>
+      <p>按照「工作/组织/产业」「教育/成长/学习」「生活/人生/情绪」「风景/摄影/短句」「社会观察」五大主题域进行标注。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📊</div>
+      <h4>关键词频次统计</h4>
+      <p>提取高频关键词（困难、努力、客户、团队、孩子、时间、长期、透支、焦虑、快乐、慢等），构建思想关键词云。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🧭</div>
+      <h4>思想演化追踪</h4>
+      <p>按年度纵向对比，观察主题重心、表达风格、情感基调的变化轨迹，识别思想拐点和沉淀过程。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔗</div>
+      <h4>底层逻辑提取</h4>
+      <p>从分散表达中提取反复出现、相互印证的核心判断，归纳为可迁移的底层逻辑模型。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎯</div>
+      <h4>应用场景映射</h4>
+      <p>将思想原则映射到典型企业/个人/社会情境中，验证其可操作性，形成"场景－原则－行动"三元对应。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 总体思想地图 -->
+<section class="section" id="mindmap">
+  <div class="section-header">
+    <div class="section-num">3</div>
+    <h2>总体思想地图</h2>
+    <p class="section-desc">以"在不确定性中持续解决真实问题"为核心，辐射五大思想域</p>
+  </div>
+  <div class="mindmap-container">
+    <div style="text-align:center"><span class="mindmap-core">🧠 在不确定性中持续解决真实问题</span></div>
+    <div class="mindmap-level" style="justify-content:center">
+      <span class="mindmap-item purple">长期主义</span>
+      <span class="mindmap-item pink">实践导向</span>
+      <span class="mindmap-item blue">组织韧性</span>
+      <span class="mindmap-item green">克制欲望</span>
+      <span class="mindmap-item orange">重视基层</span>
+    </div>
+    <div class="mindmap-level">
+      <span class="mindmap-item purple">反对空谈</span>
+      <span class="mindmap-item pink">相信协作</span>
+      <span class="mindmap-item blue">敬畏规律</span>
+      <span class="mindmap-item green">接受不确定性</span>
+      <span class="mindmap-item orange">问题解决导向</span>
+    </div>
+    <div class="cards-grid" style="margin-top:2rem">
+      <div class="card"><h4>🏭 工作/组织/产业</h4><p>占比最高。围绕制造业、客户、供应商、团队、干部、流程、成本、战略、国际化展开。</p></div>
+      <div class="card"><h4>📚 教育/成长/学习</h4><p>占比中等。通过"告诉孩子""干部培训""年轻人""读书"等表达教育理念。</p></div>
+      <div class="card"><h4>🌿 生活/人生/情绪</h4><p>占比中等。围绕焦虑、欲望、自由、快乐、爱好、面子、足够、透支展开。</p></div>
+      <div class="card"><h4>🌸 风景/花草/短句</h4><p>后期较多，2024-2025年尤其明显。观点信息较少，更多情感表达与审美生活。</p></div>
+      <div class="card"><h4>🌍 社会观察</h4><p>辅助性内容。涉及全球化、疫情、市场、城市、文化差异、信息真伪等。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 年度主题变化 -->
+<section class="section" id="timeline">
+  <div class="section-header">
+    <div class="section-num">4</div>
+    <h2>年度主题变化</h2>
+    <p class="section-desc">15 年思想重心的演进轨迹</p>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2011—2012</div>
+      <div class="timeline-text"><strong>创业激情与探索期：</strong>频繁讨论制造业本质、品牌建设、团队组建、基层力量。大量引用毛主席语录、历史典故。鼓励孩子面对现实、丢掉幻想。主题关键词：艰苦奋斗、基层、不投机、正规军。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2013—2014</div>
+      <div class="timeline-text"><strong>组织正规化思考期：</strong>反复讨论流程建设、系统管理、绩效考核的局限性。"流程建立了未必自动运行，关键还是在人"。文化差异观察增多，中德对比思考频繁。关键词：流程、系统、文化、责任。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2015—2016</div>
+      <div class="timeline-text"><strong>经济寒冬应对期：</strong>市场低迷，讨论"冬天"、成本、生存、风险管理。"凡看得见讲得清的，都不是风险，是困难"。大量关于裁员/减薪的伦理讨论，明确提出不裁员的立场。关键词：冬天、成本、风险、透支、生存。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2017—2018</div>
+      <div class="timeline-text"><strong>全球化与战略调整期：</strong>贸易战、芯片短缺、国际化问题集中出现。"昨天的经验就是明天的教训，反着做也许安全"。更多讨论跨国文化、全球布局、供应链安全。关键词：国际化、贸易战、芯片、不确定性。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2019—2020</div>
+      <div class="timeline-text"><strong>疫情冲击与韧性建设期：</strong>封控生产、远程管理、线上社交。"困难就是拿来练功的"。强调在极限压力下保持团队精神和斗志。大量年度总结和团队鼓励。关键词：疫情、封控、练功、团结、坚持。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2021—2023</div>
+      <div class="timeline-text"><strong>重启与反思期：</strong>疫情后期恢复，全球出差重启。讨论焦虑本质、时间换空间、慢下来。"焦虑来自害怕失去"。企业战略从"保生存"转向"再发展"。关键词：焦虑、慢、恢复、独立思考、信心。</div>
+    </div>
+    <div class="timeline-item"><div class="timeline-dot"></div>
+      <div class="timeline-year">2024—2025</div>
+      <div class="timeline-text"><strong>返璞归真期：</strong>微博几乎全部转为风景摄影和短句（"希望""玉兰花""踏春"等），偶有工作感悟但极少。表达极简，情绪宁静。似乎已完成思想的沉淀，进入"看山还是山"的阶段。关键词：花、季节、静、美。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 高频关键词 -->
+<section class="section" id="keywords">
+  <div class="section-header">
+    <div class="section-num">5</div>
+    <h2>高频关键词云</h2>
+    <p class="section-desc">15 年思想表达中的核心词汇分布</p>
+  </div>
+  <div class="keywords-cloud">
+    <span class="keyword xl g1">困难</span>
+    <span class="keyword xl g2">努力</span>
+    <span class="keyword lg g3">客户</span>
+    <span class="keyword lg g4">团队</span>
+    <span class="keyword lg g5">孩子</span>
+    <span class="keyword lg g6">时间</span>
+    <span class="keyword g1">长期</span>
+    <span class="keyword g2">透支</span>
+    <span class="keyword g3">焦虑</span>
+    <span class="keyword g4">快乐</span>
+    <span class="keyword g5">慢</span>
+    <span class="keyword g6">基层</span>
+    <span class="keyword g1">流程</span>
+    <span class="keyword g2">合作</span>
+    <span class="keyword g3">精神</span>
+    <span class="keyword g4">系统</span>
+    <span class="keyword g1">战略</span>
+    <span class="keyword g2">文化</span>
+    <span class="keyword g3">责任</span>
+    <span class="keyword g4">国际化</span>
+    <span class="keyword g5">变化</span>
+    <span class="keyword g6">规律</span>
+    <span class="keyword g1">发展</span>
+    <span class="keyword g2">信任</span>
+    <span class="keyword g3">独立思考</span>
+    <span class="keyword g4">结果</span>
+    <span class="keyword g5">不足</span>
+    <span class="keyword g6">准备</span>
+    <span class="keyword g1">坚持</span>
+    <span class="keyword g2">面对</span>
+    <span class="keyword g3">解决问题</span>
+    <span class="keyword g4">自信</span>
+    <span class="keyword g5">定力</span>
+    <span class="keyword g6">节奏</span>
+  </div>
+</section>
+
+<!-- 6. 企业管理思想 -->
+<section class="section" id="management">
+  <div class="section-header">
+    <div class="section-num">6</div>
+    <h2>企业管理思想</h2>
+    <p class="section-desc">覆盖组织建设、战略运营、领导力、客户关系、风险管理的完整体系</p>
+  </div>
+
+  <h3>▸ 工作本质是解决真实问题</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>不要"啥都明白的人"</h4>
+      <p>多次反对"只评价、不解决""只看流程、不看实际"。不需要袖手旁观的人，需要的是解决问题的人。</p>
+      <div class="quote">"我们不需要啥都明白的人，不需要袖手旁观的人，需要解决问题的人。"</div>
+    </div>
+    <div class="card">
+      <h4>真问题 vs 假问题</h4>
+      <p>真问题关乎技术、质量、管理系统和供应商管理；假问题关乎死板流程、汇报需要、无用KPI、部门壁垒甚至面子。</p>
+      <div class="quote">"假问题往往以学问和严肃的面貌出现，要小心不要被绕进去。"</div>
+    </div>
+  </div>
+
+  <h3>▸ 组织能力来自基层与协作</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>流程与人</h4>
+      <p>"流程建立了未必自动运行，关键还是在人"。制造企业不能"只看到KPI，看不到实施的人"。</p>
+      <div class="quote">"一个真正能够出结果的干部，一定是重视人的，每一个有血有肉的人。"</div>
+    </div>
+    <div class="card">
+      <h4>合作是文化</h4>
+      <p>"没有团队的合作，各种KPI都是表演"。结果导向的前提是对结果的理解一致。</p>
+      <div class="quote">"要把合作当作一种文化、一种价值观来尊崇。"</div>
+    </div>
+    <div class="card">
+      <h4>力量在基层</h4>
+      <p>反复强调核心竞争力在基层，要求干部看到基层的努力和创新。基层有发言权。</p>
+      <div class="quote">"核心竞争力在基层！各级干部需要认真反省一下。"</div>
+    </div>
+  </div>
+
+  <h3>▸ 困难是组织练级的常态</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>风险 vs 困难 vs 过程</h4>
+      <p>任何风险预测到了都不是风险，只是困难；任何困难准备好了都不是困难，只是过程。困难不是坏事，未准备好的困难才是坏事。</p>
+      <div class="quote">"困难就是拿来练功的！过去了，素养又会高一级。"</div>
+    </div>
+    <div class="card">
+      <h4>冬天里的战略布局</h4>
+      <p>市场低迷时不是收缩而是准备。做实业要耐得寂寞吃得苦，在最难的时候更要投入开发。</p>
+      <div class="quote">"在冬天的时候，开始春天的步伐，需要勇气，更需要智慧。"</div>
+    </div>
+  </div>
+
+  <h3>▸ 干部要有担当</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>谁大谁负主要责任</h4>
+      <p>"不准找理由，只能找方法"。职位越高，越不能停留在解释问题，而要承担整合和解决责任。</p>
+      <div class="quote">"做老大最惨的是，你会发现所有问题都有你的影子。"</div>
+    </div>
+    <div class="card">
+      <h4>关注人不是事</h4>
+      <p>告诉年轻干部：做领导最重要的是人不是事。处理不好人的事情，不是好干部。</p>
+    </div>
+  </div>
+
+  <h3>▸ 结果导向建立在共识之上</h3>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>KPI的局限性</h4>
+      <p>绩效很多东西无法量化，精神更多来自激励而不是考核。最怕见数不见物、见物不见人。</p>
+      <div class="quote">"KPI会导致目标集中，如果对目标不理解，它一定有空子好钻。"</div>
+    </div>
+    <div class="card">
+      <h4>长期合作优于短期博弈</h4>
+      <p>反对主仆关系，警惕"过于平等也许是一起死"。推崇长久合作。芯片短缺时，商务从价格关系变成理解、帮助、协调、合作。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 家庭教育思想 -->
+<section class="section" id="education">
+  <div class="section-header">
+    <div class="section-num">7</div>
+    <h2>家庭教育思想</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>独立思考是教育的核心</h4>
+      <p>信息渠道再多，也不要忘记独立思考；很多事情听到、看到未必是真的，要从基本逻辑和原理上思考。</p>
+      <div class="quote">"不管你有多少信息渠道，都不要忘记独立思考。坚守自己的思想，基于自己的思想行动，是需要勇气的。"</div>
+    </div>
+    <div class="card">
+      <h4>学习必须面对真实问题</h4>
+      <p>批评咨询人才"隔了一层活生生的日常"，认为学问最重要的是面对问题、锻炼解决能力、实践理论可行性。</p>
+      <div class="quote">"学以致用，说起来容易做起来难。学问最重要的是面对问题，锻炼解决的能力。"</div>
+    </div>
+    <div class="card">
+      <h4>成长需要压力和练级</h4>
+      <p>把困难、压力、不确定性看作能力提升的场景。压力可以激发潜能，于人于组织都是。</p>
+      <div class="quote">"压力山大，充满焦虑的阶段，也是综合能力提高的阶段。"</div>
+    </div>
+    <div class="card">
+      <h4>区分爱好与专业</h4>
+      <p>爱好是用来调剂生活的；专业培养需要投入10000小时，很苦很累。不能什么都要。</p>
+      <div class="quote">"要么专业培养，一个专业拿10000小时投进去；要么就定位在爱好，不要贪。"</div>
+    </div>
+    <div class="card">
+      <h4>承认不足、接受纠错</h4>
+      <p>被年轻同事指出拼写错误反而开心。"犯了错误有人指出来，这就是企业文化"。真正的成长环境不是维护权威，而是允许真实反馈。</p>
+    </div>
+    <div class="card">
+      <h4>普通人定位</h4>
+      <p>告诉孩子："宁愿相信自己很普通，也不要定位自己很高。成大事必冒大险，普通人家，安稳的好"。不妄自菲薄，也不好高骛远。</p>
+      <div class="quote">"很多成功的奇迹，可以学习、可以参考、可以祝福，但不可以效仿。因为这些故事里有一些很重要的东西别人没说，那就是偶然，那就是运气。"</div>
+    </div>
+    <div class="card">
+      <h4>身段与面子</h4>
+      <p>"死要面子和放不下身段都是要付出巨大成本的。很多时候，低一点，过得去，过不去的都过去了。"</p>
+    </div>
+    <div class="card">
+      <h4>成熟不能继承</h4>
+      <p>"成熟是无法继承的，只有自己去历练，在不断碰壁中体会，在不断犯错误中成长。"</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 人生哲理思想 -->
+<section class="section" id="philosophy">
+  <div class="section-header">
+    <div class="section-num">8</div>
+    <h2>人生哲理思想</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>克制欲望，避免透支</h4>
+      <p>多次用"透支"解释人生、事业、金钱、体力和欲望。过于着急会透支，透支会破产。很多痛苦来自欲望、节奏、资源错配。</p>
+      <div class="quote">"凡事有一利必有一弊。要坚信，弊一定会出现的。图利之时，要仔细考虑弊。"</div>
+    </div>
+    <div class="card">
+      <h4>快乐与钱无关</h4>
+      <p>告诉孩子快乐和钱无关、和劳累无关，与"心"有关。在印度公司十周年看到员工载歌载舞——"幸福感真的和钱没直接关系"。</p>
+      <div class="quote">"快乐和钱无关，和劳累无关，与'心'有关。在不太平中求太平，取乎一心。"</div>
+    </div>
+    <div class="card">
+      <h4>慢下来对抗焦虑</h4>
+      <p>焦虑来自害怕失去、错过、来不及。但速度未必意味着好，快可能是不平衡和透支。慢下来是克服焦虑的办法。</p>
+      <div class="quote">"焦虑是因为害怕。然而速度是否意味着好？也许不平衡、也许透支、也许浪费，最后快也是慢。"</div>
+    </div>
+    <div class="card">
+      <h4>时间换空间</h4>
+      <p>如果真的理解用时间换空间，焦虑就会少很多。过于着急会透支，过多透支会破产。资本运作如此，人生也如此。</p>
+      <div class="quote">"每个人，一生，能够做好一件事，已经很难了。"</div>
+    </div>
+    <div class="card">
+      <h4>接受不完美</h4>
+      <p>追求完美最重要的是接受不完美。没有一个人是完美的，敢于承认不完美，痛苦的密度会小一些。</p>
+    </div>
+    <div class="card">
+      <h4>与自己讲和</h4>
+      <p>"如果很多事情我们实在无法改变，那就不要着急了，和这个世界讲和，和自己讲和。"</p>
+    </div>
+    <div class="card">
+      <h4>四十岁的分界线</h4>
+      <p>引用曾国藩："四十岁以前信命是懦弱；四十岁以后不信命是愚蠢。"</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. 个人成长思想 -->
+<section class="section" id="growth">
+  <div class="section-header">
+    <div class="section-num">9</div>
+    <h2>个人成长思想</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>自我突破是最难的</h4>
+      <p>"事情发生了，容易的办法就是怪，怪天怪地怪别人。殊不知，天地别人都是无法改变的，可以真正改变的，只有自己。"</p>
+    </div>
+    <div class="card">
+      <h4>能力是练出来的</h4>
+      <p>"知识和能力是两回事，知识可以学，能力必须练。最怕遇到啥都懂的人，基本没法交流。"</p>
+    </div>
+    <div class="card">
+      <h4>守拙是一种气度</h4>
+      <p>"安于平常，守拙是一种气度。"不被急于牟利的才子利用，不为日日常新的理论方法左右。坚持一个方向，长期稳定求发展。</p>
+    </div>
+    <div class="card">
+      <h4>舒适区理论</h4>
+      <p>紧张是因为离开舒适区。避免紧张的唯一方法是扩大舒适区。社会是个大课堂，"怕啥？放下可怜的自尊，立马海阔天空。"</p>
+    </div>
+    <div class="card">
+      <h4>终身激励</h4>
+      <p>当今世界是终身激励的时代，终身学习、终身激励已经无法逃避。不建立属于自己的终身激励机制，浪费的一定是自己。</p>
+    </div>
+    <div class="card">
+      <h4>科学地大干快上</h4>
+      <p>"找到方法科学地大干快上，健康地多快好省就是创新。" 不否定精神追求，但要找到科学方法。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. 社会观察思想 -->
+<section class="section" id="society">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <h2>社会观察思想</h2>
+  </div>
+  <div class="cards-grid">
+    <div class="card">
+      <h4>中国制造系统优势</h4>
+      <p>"中国真是最完整的制造系统所在。无论产业系统还是供应商体系结构都是最好的。"</p>
+    </div>
+    <div class="card">
+      <h4>信息时代独立思考</h4>
+      <p>信息多了会晕，理论多了会乱，意见多了会衰。人多的地方不要去。保持独立思考比随大流重要。<br>
+      批判当下舆论："那么几个故事，无数人一起讲，最后也听不清楚。"</p>
+    </div>
+    <div class="card">
+      <h4>全球化的真实面貌</h4>
+      <p>跨国公司"一头不好或者好都不重要，重要的是相互支持，一起好。不能互动的跨国不是跨国。"</p>
+    </div>
+    <div class="card">
+      <h4>文化差异理解</h4>
+      <p>德国的慢和中国的急是骨子里的。"德国规范和技术创新加上中国速度和市场开发是最好的结合。"</p>
+    </div>
+    <div class="card">
+      <h4>精神与信心</h4>
+      <p>"精神和信心的缺失是最大的麻烦。以前很多做法是透支，现在还。"</p>
+    </div>
+    <div class="card">
+      <h4>代际传承的思考</h4>
+      <p>"每一代应该有努力，有积累，然后传承。跳过去，自己不创造财富，拿上面的养下面的，总有偷懒之嫌。"</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. 核心底层逻辑模型 -->
+<section class="section" id="logic">
+  <div class="section-header">
+    <div class="section-num">11</div>
+    <h2>核心底层逻辑模型</h2>
+    <p class="section-desc">12 条贯穿思想体系的底层判断</p>
+  </div>
+  <div class="cards-grid">
+    <div class="card"><div class="card-icon">01</div>
+      <h4>风险-困难-过程转化链</h4>
+      <p>风险预测到了→困难；困难准备好了→过程。核心不在于消除风险，而在于提前准备、持续练级。</p>
+    </div>
+    <div class="card"><div class="card-icon">02</div>
+      <h4>透支模型</h4>
+      <p>任何过度行为（金钱、体力、信用、欲望、资源）都会形成透支，透支必须偿还。识别隐性的透支比计算显性的超支更难。</p>
+    </div>
+    <div class="card"><div class="card-icon">03</div>
+      <h4>时间换空间</h4>
+      <p>用耐心换取成长空间。焦虑的本质是急于求成，而真正的成长需要时间积累。慢不是消极，是策略。</p>
+    </div>
+    <div class="card"><div class="card-icon">04</div>
+      <h4>基层力量论</h4>
+      <p>所有战略、流程、KPI 最终由基层的人来执行。不重视基层、看不到具体的人，组织就会空心化。</p>
+    </div>
+    <div class="card"><div class="card-icon">05</div>
+      <h4>合作共生论</h4>
+      <p>上下游不是主仆关系，也不是完全平等，而是基于长期合作的共生共赢。杀鸡取卵终不长。</p>
+    </div>
+    <div class="card"><div class="card-icon">06</div>
+      <h4>解决问题导向</h4>
+      <p>工作本质是解决真实问题。反对只评价不解决、只看流程不看实际。需要的是"解决问题的人"。</p>
+    </div>
+    <div class="card"><div class="card-icon">07</div>
+      <h4>快乐内生论</h4>
+      <p>快乐与钱无关、与劳累无关，与"心"有关。幸福感来自内心定力而非外部条件。</p>
+    </div>
+    <div class="card"><div class="card-icon">08</div>
+      <h4>独立思考原则</h4>
+      <p>信息不等于认知。听到看到未必是真的。要从基本逻辑和原理上思考，形成自己的判断系统。</p>
+    </div>
+    <div class="card"><div class="card-icon">09</div>
+      <h4>规律敬畏论</h4>
+      <p>凡事自有规律，尊重就好。正态分布、成本收益、市场周期，客观规律不可违背。不尊重规律就会被规律教训。</p>
+    </div>
+    <div class="card"><div class="card-icon">10</div>
+      <h4>知识vs能力</h4>
+      <p>知识可以学，能力必须练。看几本书以为会了，没练过不会成为能力。"最怕是遇到啥都懂的人，基本没法交流"。</p>
+    </div>
+    <div class="card"><div class="card-icon">11</div>
+      <h4>长期主义</h4>
+      <p>反对短期博弈和投机。"凡事过于在意眼前利益的人，都走不远"。坚持长期合作、长期投入、长期信用。</p>
+    </div>
+    <div class="card"><div class="card-icon">12</div>
+      <h4>不确定性接受</h4>
+      <p>"老外总是很希望了解中国到底发生了什么？接下来会发生什么？然后做计划。我总是很抑郁地看着他们，因为我也不知道。"——接受世界本来的不确定，灵活应对，不奢求完美预测。</p>
+    </div>
+  </div>
+
+  <div style="margin-top:3rem; text-align:center">
+    <h3 style="margin-bottom:1.5rem">底层逻辑流转关系</h3>
+    <div class="logic-flow">
+      <div class="logic-node primary">规律敬畏</div><span class="logic-arrow">→</span>
+      <div class="logic-node secondary">风险-困难-过程转化</div><span class="logic-arrow">→</span>
+      <div class="logic-node secondary">解决问题导向</div>
+    </div>
+    <div class="logic-flow" style="margin-top:0.5rem">
+      <div class="logic-node">长期主义+时间换空间</div><span class="logic-arrow">→</span>
+      <div class="logic-node">透支模型</div><span class="logic-arrow">→</span>
+      <div class="logic-node">快乐内生</div>
+    </div>
+    <div class="logic-flow" style="margin-top:0.5rem">
+      <div class="logic-node">基层力量+合作共生</div><span class="logic-arrow">→</span>
+      <div class="logic-node">独立思考</div><span class="logic-arrow">→</span>
+      <div class="logic-node">不确定性接受</div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. 典型应用场景 -->
+<section class="section" id="scenarios">
+  <div class="section-header">
+    <div class="section-num">12</div>
+    <h2>典型应用场景</h2>
+    <p class="section-desc">思想原则在日常中的具体呈现</p>
+  </div>
+  <div class="scenario-grid">
+    <div class="scenario-card">
+      <div class="sc-emoji">🆘</div><h4>供应链危机</h4>
+      <p>芯片短缺时，因长期积累的信任关系，上下游从价格谈判转为理解、帮助、协调、合作——验证"合作共生论"。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">🏭</div><h4>封控生产</h4>
+      <p>2022年上海封控一个月，员工坚守现场。不同工种跨线学习、相互帮助，把困难变成练功机会——验证"基层力量论"。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">📉</div><h4>市场低迷</h4>
+      <p>2015年销售见底时不裁员；趁空闲改善管理——验证"长期主义"。最后自然恢复时队伍完整。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">🌐</div><h4>海外扩张</h4>
+      <p>印度公司开拓：没有当地供应商就自己建，把文化差异变成课题而非借口——验证"不确定性接受"和"解决问题导向"。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">👨‍👩‍👧</div><h4>孩子教育</h4>
+      <p>面对金钱至上的社会风气，反复告诉孩子：做好一个普通人就是成功，独立思考比信息渠道更重要——验证"独立思考原则"。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">✈️</div><h4>跨文化管理</h4>
+      <p>德国人喜欢计划，中国市场变化快。采用"德国规范+中国速度"的互补模式——验证"规律敬畏论"与灵活应对的结合。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">🎯</div><h4>绩效考核改革</h4>
+      <p>认识到KPI无法量化精神动力后，强调"用尽量少的KPI，不断改进"——验证"知识vs能力"在制度设计上的应用。</p>
+    </div>
+    <div class="scenario-card">
+      <div class="sc-emoji">🧘</div><h4>焦虑管理</h4>
+      <p>面对个人焦虑，主动"慢下来"，理解"过于着急会透支，透支会破产"——验证"快乐内生论"在个人生活中的实践。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13. 知识卡片 -->
+<section class="section" id="cards">
+  <div class="section-header">
+    <div class="section-num">13</div>
+    <h2>可用于日常学习的知识卡片</h2>
+    <p class="section-desc">52 张思想卡片，每日一读，终身受益</p>
+  </div>
+
+  <h3>企业管理篇（18张）</h3>
+  <div class="kc-grid">
+    <div class="kc-card kc-1"><div class="kc-num">管理 #01</div><h4>解决问题的人</h4><div class="kc-quote">"我们不需要啥都明白的人，不需要袖手旁观的人，需要解决问题的人，解决问题的能力。"</div><div class="kc-source">2020-08-03</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">管理 #02</div><h4>流程与人</h4><div class="kc-quote">"流程建立了未必就自动运行，关键还是在人。让流程流起来的能力才是真本事。"</div><div class="kc-source">2019-07-01</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">管理 #03</div><h4>风险-困难-过程</h4><div class="kc-quote">"任何风险预测到了都不是风险，只是困难；任何困难准备好了都不是困难，只是过程。"</div><div class="kc-source">2019-12-31</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">管理 #04</div><h4>困难练级</h4><div class="kc-quote">"把困难当作一次练功，过去了，素养又会高一级。"</div><div class="kc-source">2022-03-17</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">管理 #05</div><h4>重视基层</h4><div class="kc-quote">"一个制造企业，最怕的是你只看到流程，看不到人。只看到KPI看不到实施的人。"</div><div class="kc-source">2020-09-09</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">管理 #06</div><h4>合作文化</h4><div class="kc-quote">"没有团队的合作，各种KPI都是表演。结果导向的前提是对结果的理解是一致的。"</div><div class="kc-source">2023-05-31</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">管理 #07</div><h4>干部担当</h4><div class="kc-quote">"谁大谁负主要责任！不准找理由，只能找方法。"</div><div class="kc-source">2018-12-20</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">管理 #08</div><h4>精神比激励重要</h4><div class="kc-quote">"绩效这个词本来就是舶来品，不够准确。精神的东西更多来自激励而不是考核。"</div><div class="kc-source">2021-04-18</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">管理 #09</div><h4>长期合作</h4><div class="kc-quote">"一味坚持主仆关系的企业，一定不长久。但是过于平等也许是一起死。关键是长久合作。"</div><div class="kc-source">2019-07-27</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">管理 #10</div><h4>冬天准备</h4><div class="kc-quote">"在冬天的时候，开始春天的步伐，需要勇气，更需要智慧。"</div><div class="kc-source">2019-11-25</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">管理 #11</div><h4>脱鞋精神</h4><div class="kc-quote">"要说困难，当初创业时，恐怕更难。无非那时光脚，现在有鞋了。问我的，回答都一样：脱鞋！"</div><div class="kc-source">2021-04-07</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">管理 #12</div><h4>结果导向</h4><div class="kc-quote">"沟通是个无底洞，所以没有过程描述，只有结果。但凡结果不好，就是沟通不成功。"</div><div class="kc-source">2018-12-26</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">管理 #13</div><h4>危机意识</h4><div class="kc-quote">"有危机意识比盲目乐观好。只是有些话不足为外人道。"</div><div class="kc-source">2024-01-18</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">管理 #14</div><h4>小步快跑</h4><div class="kc-quote">"日常就是在'逆水行舟'和'小步快跑'间不断调整和改善的过程。"</div><div class="kc-source">2020-08-11</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">管理 #15</div><h4>系统能力</h4><div class="kc-quote">"保持基础数据的动态维护能力建设，准确是一切管理工作的前提。"</div><div class="kc-source">2018-09-14</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">管理 #16</div><h4>真问题</h4><div class="kc-quote">"假问题往往以学问和严肃的面貌出现，要小心不要被绕进去，浪费时间伤感情。"</div><div class="kc-source">2018-04-28</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">管理 #17</div><h4>灵活应对</h4><div class="kc-quote">"很多事情，昨天的经验就是明天的教训。反着做也许安全。"</div><div class="kc-source">2021-04-17</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">管理 #18</div><h4>一不借钱二不拖欠</h4><div class="kc-quote">"我们坚持一不借钱，二不拖欠。其它顺天应势。"</div><div class="kc-source">2018-12-17</div></div>
+  </div>
+
+  <h3 style="margin-top:2.5rem">家庭教育篇（10张）</h3>
+  <div class="kc-grid">
+    <div class="kc-card kc-1"><div class="kc-num">教育 #01</div><h4>独立思考</h4><div class="kc-quote">"不管你有多少信息渠道，都不要忘记独立思考。坚守自己的思想，基于自己的思想行动，是需要勇气的。"</div><div class="kc-source">2022-10-08</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">教育 #02</div><h4>普通人定位</h4><div class="kc-quote">"宁愿相信自己很普通，也不要定位自己很高。成大事必冒大险，普通人家，安稳的好。"</div><div class="kc-source">2015-12-12</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">教育 #03</div><h4>爱好vs专业</h4><div class="kc-quote">"要么专业培养，10000小时投进去！要么就定位在爱好，不要贪。"</div><div class="kc-source">2021-04-20</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">教育 #04</div><h4>成熟不能继承</h4><div class="kc-quote">"成熟是无法继承的，只有自己去历练，在不断碰壁中体会，在不断犯错误中成长。"</div><div class="kc-source">2015-07-07</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">教育 #05</div><h4>身段和面子</h4><div class="kc-quote">"死要面子和放不下身段都是要付出巨大成本的。低一点，过得去，过不去的都过去了。"</div><div class="kc-source">2019-10-07</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">教育 #06</div><h4>成功不可复制</h4><div class="kc-quote">"很多成功的奇迹，可以学习，可以祝福。但不可以效仿。因为偶然和运气没得学的。"</div><div class="kc-source">2018-04-07</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">教育 #07</div><h4>认错是文化</h4><div class="kc-quote">"犯了错误有人指出来，这就是企业文化，让我看到了发展的力量。"</div><div class="kc-source">2021-04-09</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">教育 #08</div><h4>专业vs直觉</h4><div class="kc-quote">"专业研究和业余爱好是有区别的，区别在于深度和方法。没有做过作业的，不要随便定论！"</div><div class="kc-source">2016-02-27</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">教育 #09</div><h4>梦想要落地</h4><div class="kc-quote">"梦想、天真、面子……当没有相关联的内容匹配的时候，就是几个字而已。"</div><div class="kc-source">2018-12-25</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">教育 #10</div><h4>年轻人不轻狂</h4><div class="kc-quote">"人不轻狂枉少年。随着年龄要靠学和养来丰富，如果一味轻狂，就会贻笑大方。"</div><div class="kc-source">2018-02-18</div></div>
+  </div>
+
+  <h3 style="margin-top:2.5rem">人生哲理篇（12张）</h3>
+  <div class="kc-grid">
+    <div class="kc-card kc-5"><div class="kc-num">人生 #01</div><h4>透支</h4><div class="kc-quote">"难受的时候，想想是否透支了？不要想当然，量力而行，不要透支。"</div><div class="kc-source">2019-09-24</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">人生 #02</div><h4>快乐在心</h4><div class="kc-quote">"快乐和钱无关，和劳累无关，与'心'有关。在不太平中求太平，取乎一心。"</div><div class="kc-source">2018-10-21</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">人生 #03</div><h4>慢下来</h4><div class="kc-quote">"焦虑是因为害怕失去、错过、来不及。这个世界有它自己的节奏，慢下来是克服焦虑的办法。"</div><div class="kc-source">2022-01-13</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">人生 #04</div><h4>时间换空间</h4><div class="kc-quote">"如果真的理解用时间换空间，焦虑就会少很多。过于着急会透支，过多透支会破产。"</div><div class="kc-source">2022-11-16</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">人生 #05</div><h4>与自己讲和</h4><div class="kc-quote">"如果很多事情我们实在无法改变，那就不要着急了，和这个世界讲和，和自己讲和。"</div><div class="kc-source">2022-07-05</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">人生 #06</div><h4>守拙</h4><div class="kc-quote">"安于平常，守拙是一种气度。"</div><div class="kc-source">2013-02-26</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">人生 #07</div><h4>不完美</h4><div class="kc-quote">"没有一个人是完美的，敢于承认不完美，痛苦的密度会小一些，生活的勇气会多一些。"</div><div class="kc-source">2013-04-09</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">人生 #08</div><h4>凡事有成本</h4><div class="kc-quote">"要相信凡事都有成本，得了便宜总要还，偷了懒也要补。"</div><div class="kc-source">2018-10-09</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">人生 #09</div><h4>做虚虚荣做多实质</h4><div class="kc-quote">"要学会做虚虚荣，做多实质，那些被过度追捧的东西，都是不值得投资的。"</div><div class="kc-source">2022-01-30</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">人生 #10</div><h4>信用</h4><div class="kc-quote">"江湖其实很小。信用很重要。如果在江湖里把信用毁了，成本之高也许你想不到的。"</div><div class="kc-source">2018-05-14</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">人生 #11</div><h4>利必有一弊</h4><div class="kc-quote">"凡事有一利必有一弊。要坚信，弊一定会出现的。图利之时，要仔细考虑弊。"</div><div class="kc-source">2018-10-16</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">人生 #12</div><h4>英雄造时势 vs 时势造英雄</h4><div class="kc-quote">"困难的时候，要想到'英雄造时势'！否则就放弃努力了。成功的时候，要想到'时势造英雄'！否则就忘乎所以了。"</div><div class="kc-source">2019-09-29</div></div>
+  </div>
+
+  <h3 style="margin-top:2.5rem">个人成长篇（12张）</h3>
+  <div class="kc-grid">
+    <div class="kc-card kc-5"><div class="kc-num">成长 #01</div><h4>自我突破</h4><div class="kc-quote">"最难的事情，就是自我突破。天地别人都是无法改变的，可以真正改变的，只有自己。"</div><div class="kc-source">2021-03-30</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">成长 #02</div><h4>知识vs能力</h4><div class="kc-quote">"知识和能力是两回事，知识可以学，能力必须练。最怕遇到啥都懂的人，基本没法交流。"</div><div class="kc-source">2013-11-30</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">成长 #03</div><h4>舒适区</h4><div class="kc-quote">"舒适区越宽，适应能力越强。放下可怜的自尊，立马海阔天空。"</div><div class="kc-source">2011-10-14</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">成长 #04</div><h4>终身激励</h4><div class="kc-quote">"当今世界是一个终身激励的时代。不建立属于自己的终身激励机制，浪费的一定是自己。"</div><div class="kc-source">2018-08-07</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">成长 #05</div><h4>放下自己</h4><div class="kc-quote">"忘我是一种境界。放得下自己的人，朋友会越来越多。"</div><div class="kc-source">2013-07-20</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">成长 #06</div><h4>空杯心态</h4><div class="kc-quote">"过往的成功可能就是以后失败的原因，所以要及时清零。"</div><div class="kc-source">2015-02-02</div></div>
+    <div class="kc-card kc-5"><div class="kc-num">成长 #07</div><h4>格局</h4><div class="kc-quote">"格局就是不断突破自己知识和认识上的限制，不断上升，从而看到更大的系统。"</div><div class="kc-source">2018-03-19</div></div>
+    <div class="kc-card kc-6"><div class="kc-num">成长 #08</div><h4>面对批评</h4><div class="kc-quote">"听到批评就像吃辣椒，很刺激，很爽，然后很舒服。现在听到有理性的批评不容易了，且听且珍惜。"</div><div class="kc-source">2018-05-13</div></div>
+    <div class="kc-card kc-1"><div class="kc-num">成长 #09</div><h4>求人帮忙是能力</h4><div class="kc-quote">"放下身段，求人帮忙是一种能力。不会求人必败。"</div><div class="kc-source">2018-04-08</div></div>
+    <div class="kc-card kc-2"><div class="kc-num">成长 #10</div><h4>年纪大了</h4><div class="kc-quote">"要学会服老。要懂得管理情绪，管理欲望，切莫自以为是。要欣赏年轻人，为他们的进步鼓掌。"</div><div class="kc-source">2018-10-27</div></div>
+    <div class="kc-card kc-3"><div class="kc-num">成长 #11</div><h4>只做好一件事</h4><div class="kc-quote">"每个人，一生，能够做好一件事，已经很难了。天才在天上，而我们，在人间。"</div><div class="kc-source">2022-11-16</div></div>
+    <div class="kc-card kc-4"><div class="kc-num">成长 #12</div><h4>压力激发潜能</h4><div class="kc-quote">"压力山大，充满焦虑的阶段，也是综合能力提高的阶段。超越很苦，一旦越过去了，就是又一个柳暗花明。"</div><div class="kc-source">2023-01-16</div></div>
+  </div>
+</section>
+
+<!-- 14. 结论与使用建议 -->
+<section class="section" id="conclusion">
+  <div class="section-header">
+    <div class="section-num">14</div>
+    <h2>结论与使用建议</h2>
+  </div>
+
+  <div class="cards-grid">
+    <div class="card">
+      <h4>📌 核心结论</h4>
+      <p>吕克勤的思想底色是：<strong>在高度不确定的产业环境中，用长期主义、实践能力、组织韧性和克制心态，持续解决真实问题。</strong>他不是单纯的"正能量"输出者，而是反复强调：困难不可避免，关键是准备、练功、合作、调整、坚持、解决问题。其思想经历了从青年激越到中年务实，再到晚年返璞的完整生命周期，形成了一个自洽且可迁移的思想体系。</p>
+    </div>
+    <div class="card">
+      <h4>🎯 对吕老师的意义</h4>
+      <p>这是一份生日礼物，也是一面镜子。15年的微博记录凝聚了一个企业家、一个父亲、一个独立思考者的精神轨迹。希望这些系统化的梳理能让吕老师看到自己思想的完整图景——那些在深夜、在机场、在车间、在异国他乡写下的文字，已经形成了一个有意义的知识体系。</p>
+    </div>
+    <div class="card">
+      <h4>📖 作为学习手册</h4>
+      <p>52张知识卡片可按天阅读。建议每天一张，一周一个主题域（企业管理→家庭教育→人生哲理→个人成长）。阅读时注意：每张卡片的思想不是孤立教条，而是有上下文的实践智慧——想一想吕老师是在什么情境下说的这句话，背后的问题是什么。</p>
+    </div>
+    <div class="card">
+      <h4>🔄 后续更新建议</h4>
+      <p>本报告基于2026年6月收集的数据。如吕老师后续有新表达（即使频率很低），可每隔2-3年更新一次关键词和主题分析，观察思想轨迹的延续。也可将本报告作为与企业文化培训、人才发展项目结合的材料，让更多人从中受益。</p>
+    </div>
+  </div>
+
+  <div style="margin-top:2.5rem; background:var(--accent-light); border-radius:var(--radius); padding:2.5rem; text-align:center; border:1px solid rgba(59,130,246,0.3)">
+    <p style="font-size:1.3rem; color:#1d4ed8; font-weight:500; line-height:1.7">
+      "悠悠万事，唯此为大，克己复礼。"<br>
+      <span style="font-size:0.95rem; font-weight:400; margin-top:0.8rem; display:inline-block">——微博个人简介，始终未变</span>
+    </p>
+  </div>
+</section>
+
+<!-- 15. 证据索引 -->
+<section class="section" id="evidence">
+  <div class="section-header">
+    <div class="section-num">15</div>
+    <h2>附录：证据索引</h2>
+    <p class="section-desc">本报告中关键引用的原始出处</p>
+  </div>
+  <div style="overflow-x:auto; background:var(--surface); border-radius:var(--radius); box-shadow:var(--shadow-sm); border:1px solid var(--border)">
+    <table class="evidence-table">
+      <thead><tr><th style="width:10%">年份</th><th>引用内容摘要</th><th style="width:12%">日期</th></tr></thead>
+      <tbody>
+        <tr><td class="t-year">2025</td><td>2025年全部为风景摄影短句</td><td>全年</td></tr>
+        <tr><td class="t-year">2024</td><td>"和团队回顾过往艰辛，展望未来发展。我们在一起就是力量。"</td><td>01-27</td></tr>
+        <tr><td class="t-year">2023</td><td>"压力山大，充满焦虑的阶段，也是综合能力提高的阶段。"</td><td>01-16</td></tr>
+        <tr><td class="t-year">2023</td><td>"没有团队的合作，各种KPI都是表演。结果导向的前提是对结果的理解一致。"</td><td>05-31</td></tr>
+        <tr><td class="t-year">2022</td><td>"焦虑是因为害怕。慢下来是克服焦虑的办法。"</td><td>01-13</td></tr>
+        <tr><td class="t-year">2022</td><td>"不管有多少信息渠道，都不要忘记独立思考。"</td><td>10-08</td></tr>
+        <tr><td class="t-year">2022</td><td>"过于着急会透支，过多透支会破产。每个人一生做好一件事已经很难。"</td><td>11-16</td></tr>
+        <tr><td class="t-year">2022</td><td>"再大的困难都是用来克服的，困难就是拿来练功的。"</td><td>04-28</td></tr>
+        <tr><td class="t-year">2021</td><td>"脱鞋！当初创业更难，无非那时光脚，现在有鞋了。"</td><td>04-07</td></tr>
+        <tr><td class="t-year">2021</td><td>"犯了错误有人指出来，这就是企业文化。"</td><td>04-09</td></tr>
+        <tr><td class="t-year">2021</td><td>"爱好是调剂生活；专业培养要投10000小时。"</td><td>04-20</td></tr>
+        <tr><td class="t-year">2021</td><td>"昨天的经验就是明天的教训。反着做也许安全。"</td><td>04-17</td></tr>
+        <tr><td class="t-year">2019</td><td>"任何风险预测到了都不是风险，只是困难；任何困难准备好了都不是困难，只是过程。"</td><td>12-31</td></tr>
+        <tr><td class="t-year">2019</td><td>"流程建立了未必自动运行，关键还是在人。"</td><td>07-01</td></tr>
+        <tr><td class="t-year">2019</td><td>"上下游关系：主仆不长久，平等可能一起死，长久合作最好。"</td><td>07-27</td></tr>
+        <tr><td class="t-year">2019</td><td>"死要面子和放不下身段都要付出巨大成本。"</td><td>10-07</td></tr>
+        <tr><td class="t-year">2019</td><td>"困难的时候想到英雄造时势；成功的时候想到时势造英雄。"</td><td>09-29</td></tr>
+        <tr><td class="t-year">2019</td><td>"难受的时候，想想是否透支了？"</td><td>09-24</td></tr>
+        <tr><td class="t-year">2018</td><td>"快乐和钱无关，和劳累无关，与'心'有关。"</td><td>10-21</td></tr>
+        <tr><td class="t-year">2018</td><td>"凡事都有成本，得了便宜总要还。"</td><td>10-09</td></tr>
+        <tr><td class="t-year">2018</td><td>"谁大谁负主要责任！不准找理由，只能找方法。"</td><td>12-20</td></tr>
+        <tr><td class="t-year">2018</td><td>"坚持一不借钱，二不拖欠。顺天应势。"</td><td>12-17</td></tr>
+        <tr><td class="t-year">2018</td><td>"假问题往往以学问和严肃的面貌出现。"</td><td>04-28</td></tr>
+        <tr><td class="t-year">2018</td><td>"很多成功的奇迹可以学习，但不可以效仿——因为偶然和运气没得学。"</td><td>04-07</td></tr>
+        <tr><td class="t-year">2018</td><td>"最怕只看到流程，看不到人。"</td><td>09-09</td></tr>
+        <tr><td class="t-year">2016</td><td>"专业研究和业余爱好有区别，区别在于深度和方法。"</td><td>02-27</td></tr>
+        <tr><td class="t-year">2015</td><td>"成熟无法继承，只有自己去历练。"</td><td>07-07</td></tr>
+        <tr><td class="t-year">2015</td><td>"宁愿相信自己很普通，成大事必冒大险。"</td><td>12-12</td></tr>
+        <tr><td class="t-year">2013</td><td>"没有一个人是完美的，敢于承认不完美。"</td><td>04-09</td></tr>
+        <tr><td class="t-year">2013</td><td>"安于平常，守拙是一种气度。"</td><td>02-26</td></tr>
+        <tr><td class="t-year">2013</td><td>"知识和能力是两回事，知识可以学，能力必须练。"</td><td>11-30</td></tr>
+        <tr><td class="t-year">2012</td><td>"告诉孩子：独立思考，精神健全，不畏理论强权。"</td><td>12-24</td></tr>
+        <tr><td class="t-year">2011</td><td>"舒适区越宽，适应能力越强。"</td><td>10-14</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="text-align:center; margin-top:1rem; color:#94a3b8; font-size:0.85rem">
+    以上为精选代表性引用。完整数据见原始文档：
+    <br>吕克勤微博文字内容汇总 2011-2012 / 2013-2014 / 2015-2016 / 2017-2018 / 2018-2026.docx
+  </p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>报告生成时间：2026年6月23日 &nbsp;|&nbsp; 数据来源：@吕克勤 微博（UID: 2215400643）2011-2025年公开发布内容</p>
+  <p style="margin-top:0.5rem">🎂 献给吕克勤老师 — 生日快乐。思想长青，克勤致远。</p>
+</footer>
+
+
+
+</body></html>
